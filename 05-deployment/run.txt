@@ -1,0 +1,7 @@
+To build the image, navigate to the orchestration directory in your terminal and run:
+docker build -t ggal-price-prediction .
+
+Then, to run the container:
+docker run ggal-price-prediction
+ 
+This will execute the ggal_prefect_pipeline.py script inside the container. 
